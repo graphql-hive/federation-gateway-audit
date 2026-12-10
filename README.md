@@ -15,11 +15,11 @@ This repository contains a set of tests to evaluate and compare the compatibilit
 |                                                                  [Cosmo Router](https://wundergraph.com)                                                                   |    99.05%     | 🟢 208 ❌ 2  | 🟢 46 ❌ 2  |
 |                                                         [Hive Gateway](https://the-guild.dev/graphql/hive/gateway)                                                         |    99.05%     | 🟢 208 ❌ 2  | 🟢 47 ❌ 1  |
 | [Apollo Router v3 (dev-v3.x, incremental planner)](https://github.com/apollographql/router/blob/dev-v3.x/docs/source/routing/query-planning/incremental-query-planner.mdx) |    97.14%     | 🟢 204 ❌ 6  | 🟢 45 ❌ 3  |
-|                                                [Hot Chocolate Fusion](https://chillicream.com/docs/hotchocolate/v16/fusion)                                                |    96.19%     | 🟢 202 ❌ 8  | 🟢 45 ❌ 3  |
 |                                                              [Apollo Router](https://www.apollographql.com/)                                                               |    95.24%     | 🟢 200 ❌ 10 | 🟢 43 ❌ 5  |
 |                                                              [Apollo Gateway](https://www.apollographql.com/)                                                              |    94.76%     | 🟢 199 ❌ 11 | 🟢 42 ❌ 6  |
 |                                                       [Apollo Router v3 (dev-v3.x)](https://www.apollographql.com/)                                                        |    94.76%     | 🟢 199 ❌ 11 | 🟢 42 ❌ 6  |
 |                                                                  [Grafbase Gateway](https://grafbase.com)                                                                  |    88.57%     | 🟢 186 ❌ 24 | 🟢 40 ❌ 8  |
+|                                                [Hot Chocolate Fusion](https://chillicream.com/docs/hotchocolate/v16/fusion)                                                |    87.62%     | 🟢 184 ❌ 26 | 🟢 44 ❌ 4  |
 
 <!-- gateways:end -->
 
