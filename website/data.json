@@ -46,7 +46,7 @@
   },
   {
     "name": "Hot Chocolate Fusion",
-    "cases": { "total": 210, "passed": 180, "failed": 30 },
-    "suites": { "total": 48, "passed": 43, "failed": 5 }
+    "cases": { "total": 210, "passed": 184, "failed": 26 },
+    "suites": { "total": 48, "passed": 44, "failed": 4 }
   }
 ]

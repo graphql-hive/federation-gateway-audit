@@ -13,7 +13,7 @@
 |                                                              [Apollo Gateway](https://www.apollographql.com/)                                                              |    94.76%     | 🟢 199 ❌ 11 | 🟢 42 ❌ 6  |
 |                                                       [Apollo Router v3 (dev-v3.x)](https://www.apollographql.com/)                                                        |    94.76%     | 🟢 199 ❌ 11 | 🟢 42 ❌ 6  |
 |                                                                  [Grafbase Gateway](https://grafbase.com)                                                                  |    88.57%     | 🟢 186 ❌ 24 | 🟢 40 ❌ 8  |
-|                                                [Hot Chocolate Fusion](https://chillicream.com/docs/hotchocolate/v16/fusion)                                                |    85.71%     | 🟢 180 ❌ 30 | 🟢 43 ❌ 5  |
+|                                                [Hot Chocolate Fusion](https://chillicream.com/docs/hotchocolate/v16/fusion)                                                |    87.62%     | 🟢 184 ❌ 26 | 🟢 44 ❌ 4  |
 
 ## Detailed Results
 
@@ -996,7 +996,7 @@ You can look at the full list of tests [here](./src/test-suites/). Every test id
 <a href="./src/test-suites/abstract-types">abstract-types</a>
 <pre>❌❌❌❌❌❌❌❌❌❌❌❌❌❌❌❌❌❌</pre>
 <a href="./src/test-suites/child-type-mismatch">child-type-mismatch</a>
-<pre>❌❌❌❌</pre>
+<pre>🟢🟢🟢🟢</pre>
 <a href="./src/test-suites/circular-reference-interface">circular-reference-interface</a>
 <pre>🟢🟢</pre>
 <a href="./src/test-suites/complex-entity-call">complex-entity-call</a>
