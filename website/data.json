@@ -1,10 +1,5 @@
 [
   {
-    "name": "Hive Gateway (Rust QP)",
-    "cases": { "total": 210, "passed": 210, "failed": 0 },
-    "suites": { "total": 48, "passed": 48, "failed": 0 }
-  },
-  {
     "name": "Hive Router",
     "cases": { "total": 210, "passed": 210, "failed": 0 },
     "suites": { "total": 48, "passed": 48, "failed": 0 }
@@ -13,11 +8,6 @@
     "name": "Cosmo Router",
     "cases": { "total": 210, "passed": 208, "failed": 2 },
     "suites": { "total": 48, "passed": 46, "failed": 2 }
-  },
-  {
-    "name": "Hive Gateway",
-    "cases": { "total": 210, "passed": 208, "failed": 2 },
-    "suites": { "total": 48, "passed": 47, "failed": 1 }
   },
   {
     "name": "Apollo Router v3 (dev-v3.x, incremental planner)",
@@ -30,11 +20,6 @@
     "suites": { "total": 48, "passed": 43, "failed": 5 }
   },
   {
-    "name": "Hot Chocolate Fusion",
-    "cases": { "total": 210, "passed": 200, "failed": 10 },
-    "suites": { "total": 48, "passed": 44, "failed": 4 }
-  },
-  {
     "name": "Apollo Gateway",
     "cases": { "total": 210, "passed": 199, "failed": 11 },
     "suites": { "total": 48, "passed": 42, "failed": 6 }
@@ -45,8 +30,23 @@
     "suites": { "total": 48, "passed": 42, "failed": 6 }
   },
   {
+    "name": "Hot Chocolate Fusion",
+    "cases": { "total": 210, "passed": 195, "failed": 15 },
+    "suites": { "total": 48, "passed": 43, "failed": 5 }
+  },
+  {
     "name": "Grafbase Gateway",
     "cases": { "total": 210, "passed": 186, "failed": 24 },
     "suites": { "total": 48, "passed": 40, "failed": 8 }
+  },
+  {
+    "name": "Hive Gateway",
+    "cases": { "total": 210, "passed": 0, "failed": 210 },
+    "suites": { "total": 48, "passed": 0, "failed": 48 }
+  },
+  {
+    "name": "Hive Gateway (Rust QP)",
+    "cases": { "total": 210, "passed": 0, "failed": 210 },
+    "suites": { "total": 48, "passed": 0, "failed": 48 }
   }
 ]
